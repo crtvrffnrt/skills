@@ -5,15 +5,14 @@ description: Adaptive Nmap reconnaissance, reliable TCP/UDP port discovery, serv
 
 # nmap-fast-extensive
 
-Run as root (no sudo). Use only confirmed in-scope targets and permitted checks. Reuse existing evidence; select parameters for the objective, network quality and remaining gaps. Do not enforce a fixed scan sequence.
+Run as root (no sudo). Use only confirmed in-scope targets and permitted checks. Reuse existing evidence; select parameters for the objective, network quality and remaining gaps.
 
-## Fast and extensive Nmap scanning skill for authorized penetration testing
-
+## Fast and extensive and active Nmap scanning skill for authorized penetration testing
 ### When to Use
 - Performing comprehensive asset discovery across large enterprise networks during authorized assessments
 - Enumerating service versions and configurations to identify outdated or vulnerable software
-- Performing rapid full-port scans with rate limiting to avoid IDS/ IPS triggering
-- Scripting automated vulnerability checks using Nmap with structured output
+- Performing rapid offensive and intrusiv full-port scans.
+- when it is required to scan a host to find out which sockts are open. 
 
 ### Usage
 
@@ -28,7 +27,7 @@ PORTS=$(sudo nmap -sS -p- --min-rate 500 --max-rate 2000 -Pn -n --open "$TARGET"
 
 #### Parameters
 - `--min-rate 500`: Minimum scan rate (packets per second)
-- `--max-rate 2000`: Maximum scan rate (packets per second)
+- `--max-rate 3000`: Maximum scan rate (packets per second)
 - `-sS`: SYN scan (stealthy, requires root)
 - `-p-`: Scan all 65535 ports
 - `-Pn`: Skip host discovery
